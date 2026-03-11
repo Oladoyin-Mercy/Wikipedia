@@ -1,0 +1,96 @@
+body {
+    background-color: rgb(16,20,24);
+    color: white;
+}
+
+
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+
+.top {
+    align-items: center;
+}
+
+span {
+    font-size: 20px;
+}
+
+p {
+    font-size: 12px;
+}
+
+img {
+    position: relative;
+    top: 170px;
+    left: 550px;
+}
+
+
+.absolute1 {
+    position: absolute;
+    left: 450px;
+    top: 180px;
+}
+
+.absolute2 {
+    position: absolute;
+    left: 750px;
+    top: 180px;
+}
+
+
+.absolute3 {
+    position: absolute;
+    left: 410px;
+}
+
+
+.absolute4 {
+    position: absolute;
+    left: 800px;
+}
+
+
+.absolute5 {
+    position: absolute;
+    left: 400px;
+    top: 300px;
+}
+
+
+.absolute6 {
+    position: absolute;
+    left: 830px;
+    top: 300px;
+}
+
+.absolute7 {
+    position: absolute;
+    left: 400px;
+    top: 350px;
+}
+
+
+.absolute8 {
+    position: absolute;
+    left: 850px;
+    top: 355px;
+}
+
+
+.absolute9 {
+    position: absolute;
+    left: 500px;
+    top: 420px;
+}
+
+
+.absolute10 {
+    position: absolute;
+    left: 700px;
+    top: 420px;
+}
